@@ -1,5 +1,8 @@
 # CHANGELOG
 
+6.0.3
+- Updated translations
+
 6.0.2 - 2026-11-30
 - Improved handling of product category values when archiving
 
