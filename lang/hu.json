@@ -1,1 +1,27 @@
-{}
+{
+    "CustomVariables": {
+        "ColumnCustomVariableName": "Egyéni változó neve",
+        "ColumnCustomVariableValue": "Egyéni változó értéke",
+        "CreateNewSlot": "Az elérhető egyéniváltozó-helyek számának növelése",
+        "CreatingCustomVariableTakesTime": "Az adatbázis méretétől függően egy új egyéniváltozó-hely létrehozása hosszú időt vehet igénybe. Ezért ez csak parancssorból végrehajtott paranccsal végezhető el.",
+        "CurrentAvailableCustomVariables": "Jelenleg webhelyenként legfeljebb %s egyéni változót használhat.",
+        "CustomVariables": "Egyéni változók",
+        "CustomVariablesReportDocumentation": "Ez a jelentés az egyéni változókról tartalmaz információkat. Kattintson egy változó nevére az értékek eloszlásának megtekintéséhez. %1$s Az egyéni változókról általában a %2$smatomo.org egyéni változókról szóló dokumentációjában%3$s olvashat bővebben.",
+        "CustomVariablesSubcategoryHelp1": "Ez a jelentés az egyéni változókról tartalmaz információkat. Kattintson egy változó nevére az értékek eloszlásának megtekintéséhez.",
+        "CustomVariablesSubcategoryHelp2": "A témáról az online útmutatóban olvashat bővebben.",
+        "Index": "Index",
+        "ManageDescription": "Ez az áttekintés megmutatja a(z) „%s” webhely összes egyéniváltozó-helyét és azok használatát. Az egyes helyeken belüli nevek a használatuk összesített gyakorisága szerint vannak rendezve.",
+        "MetricsAreOnlyAvailableForVisitScope": "Megjegyzés: a(z) %1$s mutatók csak a(z) %2$s hatókörű egyéni változókhoz érhetők el.",
+        "MetricsNotAvailableForPageScope": "A(z) %1$s hatókörű egyéni változóknál e mutatók oszlopértéke: %2$s",
+        "PluginDescription": "Az egyéni változók név–érték párok, amelyeket a JavaScript API használatával látogatókhoz vagy bármely műveletükhöz rendelhet. A Matomo ezután jelentést készít arról, hány látogatás, oldal és konverzió tartozik az egyes egyéni nevekhez és értékekhez. A látogatói naplóban minden felhasználó és művelet részletes egyéni változói megtekinthetők. Ez a bővítmény szükséges az e-kereskedelmi elemzés használatához!",
+        "ScopeConversion": "konverziós hatókör",
+        "ScopePage": "oldalhatókör",
+        "ScopeVisit": "látogatási hatókör",
+        "ScopeX": "Hatókör: %s",
+        "SlotsReportIsGeneratedOverTime": "A jelentés adatai idővel gyűlnek össze. Egy-két napba telhet, amíg megjelennek az első adatok, és néhány hétbe, amíg a jelentés teljesen pontos lesz.",
+        "ToCreateCustomVarExecute": "Új egyéniváltozó-hely létrehozásához hajtsa végre a következő parancsot a Matomo telepítési könyvtárában:",
+        "Unused": "Nem használt",
+        "UsageDetails": "%1$s látogatás és %2$s művelet a webhely létrehozása óta.",
+        "Usages": "Használatok"
+    }
+}
