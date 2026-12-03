@@ -2,9 +2,26 @@
     "CustomVariables": {
         "ColumnCustomVariableName": "Tên biến tùy chọn",
         "ColumnCustomVariableValue": "Giá trị của biến tùy chọn",
+        "CreateNewSlot": "Tăng số vị trí biến tùy chỉnh khả dụng",
+        "CreatingCustomVariableTakesTime": "Tạo vị trí biến tùy chỉnh mới có thể mất nhiều thời gian tùy theo kích thước cơ sở dữ liệu. Vì vậy, chỉ có thể thực hiện thông qua một lệnh cần chạy trên dòng lệnh.",
+        "CurrentAvailableCustomVariables": "Hiện tại, bạn có thể sử dụng tối đa %s biến tùy chỉnh cho mỗi trang web.",
         "CustomVariables": "Các biến tùy chọn",
         "CustomVariablesReportDocumentation": "Báo cáo này chứa thông tin về các biến tùy chỉnh. Vui lòng chọn tên biến để xem phân bố của các giá trị. %1$s Để tìm hiểu thêm thông tin chung về các biến tùy chỉnh, đọc %2$s Tài liệu hướng dẫn về biến tùy chỉnh trên matomo.org %3$s",
+        "CustomVariablesSubcategoryHelp1": "Báo cáo này chứa thông tin về các biến tùy chỉnh. Nhấp vào tên biến để xem phân bố các giá trị.",
+        "CustomVariablesSubcategoryHelp2": "Đọc thêm về chủ đề này trong hướng dẫn trực tuyến.",
+        "Index": "Chỉ mục",
+        "ManageDescription": "Tổng quan này hiển thị tất cả vị trí biến tùy chỉnh và việc sử dụng chúng cho trang web '%s'. Các tên trong mỗi vị trí được sắp xếp theo tổng tần suất sử dụng.",
+        "MetricsAreOnlyAvailableForVisitScope": "Lưu ý: Các chỉ số %1$s chỉ khả dụng cho biến tùy chỉnh thuộc phạm vi %2$s.",
+        "MetricsNotAvailableForPageScope": "Đối với biến tùy chỉnh thuộc phạm vi %1$s, giá trị cột cho các chỉ số này là %2$s",
+        "PluginDescription": "Biến tùy chỉnh là các cặp (tên, giá trị) mà bạn có thể gán cho khách truy cập hoặc bất kỳ hành động nào của họ bằng API Javascript. Sau đó, Matomo sẽ báo cáo số lượt truy cập, trang và chuyển đổi cho từng tên và giá trị tùy chỉnh. Xem chi tiết biến tùy chỉnh cho từng người dùng và hành động trong Nhật ký khách truy cập. Tiện ích này là bắt buộc để sử dụng tính năng Phân tích thương mại điện tử!",
+        "ScopeConversion": "phạm vi chuyển đổi",
         "ScopePage": "Trang phạm vi",
-        "ScopeVisit": "sự viếng thăm trong phạm vi nào đó"
+        "ScopeVisit": "sự viếng thăm trong phạm vi nào đó",
+        "ScopeX": "Phạm vi %s",
+        "SlotsReportIsGeneratedOverTime": "Dữ liệu cho báo cáo này sẽ được bổ sung dần theo thời gian. Có thể mất một hoặc hai ngày để thấy dữ liệu và vài tuần để báo cáo hoàn toàn chính xác.",
+        "ToCreateCustomVarExecute": "Để tạo vị trí biến tùy chỉnh mới, hãy thực thi lệnh sau trong bản cài đặt Matomo:",
+        "Unused": "Chưa sử dụng",
+        "UsageDetails": "%1$s lượt truy cập và %2$s hành động kể từ khi tạo trang web này.",
+        "Usages": "Lượt sử dụng"
     }
 }
