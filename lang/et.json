@@ -2,10 +2,26 @@
     "CustomVariables": {
         "ColumnCustomVariableName": "Kohandatud muutuja nimi",
         "ColumnCustomVariableValue": "Kohandatud muutuja väärtus",
+        "CreateNewSlot": "Suurenda saadaolevate kohandatud muutujate pesade arvu",
+        "CreatingCustomVariableTakesTime": "Uue kohandatud muutuja pesa loomine võib olenevalt sinu andmebaasi suurusest võtta kaua aega. Seetõttu saab seda teha ainult käsuga, mis tuleb käivitada käsurealt.",
+        "CurrentAvailableCustomVariables": "Praegu saad iga veebilehe kohta kasutada kuni %s kohandatud muutujat.",
         "CustomVariables": "Kohandatud muutujad",
+        "CustomVariablesReportDocumentation": "See aruanne sisaldab teavet sinu kohandatud muutujate kohta. Väärtuste jaotuse nägemiseks klõpsa muutuja nimel. %1$s Kohandatud muutujate kohta üldise lisateabe saamiseks loe %2$skohandatud muutujate dokumentatsiooni veebilehel matomo.org%3$s",
+        "CustomVariablesSubcategoryHelp1": "See aruanne sisaldab teavet sinu kohandatud muutujate kohta. Väärtuste jaotuse nägemiseks klõpsa muutuja nimel.",
+        "CustomVariablesSubcategoryHelp2": "Loe selle teema kohta lisateavet veebijuhendist.",
+        "Index": "Indeks",
+        "ManageDescription": "See ülevaade näitab kõiki kohandatud muutujate pesi ja nende kasutust veebilehel '%s'. Iga pesa nimed on järjestatud nende kogukasutuse sageduse järgi.",
+        "MetricsAreOnlyAvailableForVisitScope": "Märkus: näitajad %1$s on saadaval ainult skoobiga %2$s kohandatud muutujatele.",
+        "MetricsNotAvailableForPageScope": "Skoobiga %1$s kohandatud muutujate korral on nende näitajate veeru väärtus %2$s",
+        "PluginDescription": "Kohandatud muutujad on nime ja väärtuse paarid, mida saad JavaScripti API abil määrata külastajatele või nende mis tahes tegevusele. Matomo esitab seejärel iga kohandatud nime ja väärtuse kohta külastuste, lehtede ja eesmärkide täitmiste arvu. Iga kasutaja ja tegevuse üksikasjalikke kohandatud muutujaid näed külastuste logis. See lisatarkvara on vajalik e-äri analüütika funktsiooni kasutamiseks!",
+        "ScopeConversion": "skoop: tulu tekitamine",
         "ScopePage": "skoop: lehekülg",
         "ScopeVisit": "skoop: külastus",
-        "Index": "Indeks",
+        "ScopeX": "Skoop %s",
+        "SlotsReportIsGeneratedOverTime": "Selle aruande andmed kogunevad aja jooksul. Esimeste andmete nägemiseni võib kuluda päev või paar ja aruande täieliku täpsuseni mõni nädal.",
+        "ToCreateCustomVarExecute": "Uue kohandatud muutuja pesa loomiseks käivita oma Matomo paigalduses järgmine käsk:",
+        "Unused": "Kasutamata",
+        "UsageDetails": "%1$s külastust ja %2$s tegevust alates selle veebilehe loomisest.",
         "Usages": "Kasutamised"
     }
 }
