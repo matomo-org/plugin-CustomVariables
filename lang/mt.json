@@ -1,1 +1,27 @@
-{}
+{
+    "CustomVariables": {
+        "ColumnCustomVariableName": "Isem il-Varjabbli Personalizzata",
+        "ColumnCustomVariableValue": "Valur tal-Varjabbli Personalizzata",
+        "CreateNewSlot": "Żid in-numru ta' slots disponibbli għall-Varjabbli Personalizzati",
+        "CreatingCustomVariableTakesTime": "Il-ħolqien ta' slot ġdid ta' varjabbli personalizzata jista' jieħu ħafna żmien, skont id-daqs tad-database tiegħek. Għalhekk, dan jista' jsir biss permezz ta' kmand li jrid jiġi eżegwit fil-linja tal-kmand.",
+        "CurrentAvailableCustomVariables": "Bħalissa tista' tuża sa %s Varjabbli Personalizzati għal kull sit.",
+        "CustomVariables": "Varjabbli Personalizzati",
+        "CustomVariablesReportDocumentation": "Dan ir-rapport fih informazzjoni dwar il-Varjabbli Personalizzati tiegħek. Ikklikkja fuq l-isem ta' varjabbli biex tara d-distribuzzjoni tal-valuri. %1$s Għal aktar informazzjoni dwar il-Varjabbli Personalizzati b'mod ġenerali, aqra d-%2$sdokumentazzjoni dwar il-Varjabbli Personalizzati fuq matomo.org%3$s",
+        "CustomVariablesSubcategoryHelp1": "Dan ir-rapport fih informazzjoni dwar il-Varjabbli Personalizzati tiegħek. Ikklikkja fuq l-isem ta' varjabbli biex tara d-distribuzzjoni tal-valuri.",
+        "CustomVariablesSubcategoryHelp2": "Aqra aktar dwar dan is-suġġett fil-gwida online.",
+        "Index": "Indiċi",
+        "ManageDescription": "Din il-ħarsa ġenerali turi s-slots kollha tal-varjabbli personalizzati u l-użu tagħhom għas-sit web '%s'. L-ismijiet f'kull slot huma ordnati skont kemm intużaw b'kollox.",
+        "MetricsAreOnlyAvailableForVisitScope": "Nota: il-metriċi %1$s huma disponibbli biss għall-Varjabbli Personalizzati tal-ambitu %2$s.",
+        "MetricsNotAvailableForPageScope": "Għall-Varjabbli Personalizzati tal-ambitu %1$s, il-valur tal-kolonna għal dawn il-metriċi huwa %2$s",
+        "PluginDescription": "Il-Varjabbli Personalizzati huma pari (isem, valur) li tista' tassenja permezz tal-API JavaScript lill-viżitaturi jew lil kwalunkwe azzjoni tagħhom. Imbagħad Matomo jirrapporta kemm hemm żjarat, paġni u konverżjonijiet għal kull wieħed minn dawn l-ismijiet u l-valuri personalizzati. Ara l-Varjabbli Personalizzati dettaljati għal kull utent u azzjoni fir-Reġistru tal-Viżitaturi. Dan il-plugin huwa meħtieġ biex tuża l-funzjonalità tal-Analitika tal-Ecommerce!",
+        "ScopeConversion": "ambitu tal-konverżjoni",
+        "ScopePage": "ambitu tal-paġna",
+        "ScopeVisit": "ambitu taż-żjara",
+        "ScopeX": "Ambitu %s",
+        "SlotsReportIsGeneratedOverTime": "Id-data għal dan ir-rapport timtela maż-żmien. Jista' jieħu ġurnata jew tnejn biex tara xi data u ftit ġimgħat sakemm ir-rapport ikun għal kollox preċiż.",
+        "ToCreateCustomVarExecute": "Biex toħloq slot ġdid ta' varjabbli personalizzata, eżegwixxi l-kmand li ġej fl-installazzjoni ta' Matomo tiegħek:",
+        "Unused": "Mhux użat",
+        "UsageDetails": "%1$s żjarat u %2$s azzjonijiet mill-ħolqien ta' dan is-sit web.",
+        "Usages": "Użi"
+    }
+}
