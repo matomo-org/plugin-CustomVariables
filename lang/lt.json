@@ -1,5 +1,27 @@
 {
     "CustomVariables": {
+        "ColumnCustomVariableName": "Pasirinktinio kintamojo pavadinimas",
+        "ColumnCustomVariableValue": "Pasirinktinio kintamojo reikšmė",
+        "CreateNewSlot": "Padidinti pasiekiamų pasirinktinių kintamųjų vietų skaičių",
+        "CreatingCustomVariableTakesTime": "Naujos pasirinktinio kintamojo vietos kūrimas gali užtrukti ilgai, priklausomai nuo duomenų bazės dydžio. Todėl tai galima padaryti tik vykdant komandą komandų eilutėje.",
+        "CurrentAvailableCustomVariables": "Šiuo metu vienoje svetainėje galite naudoti iki %s pasirinktinių kintamųjų.",
+        "CustomVariables": "Pasirinktiniai kintamieji",
+        "CustomVariablesReportDocumentation": "Šioje ataskaitoje pateikiama informacija apie jūsų pasirinktinius kintamuosius. Spustelėkite kintamojo pavadinimą, kad pamatytumėte reikšmių pasiskirstymą. %1$s Daugiau bendros informacijos apie pasirinktinius kintamuosius rasite %2$spasirinktinių kintamųjų dokumentacijoje matomo.org%3$s",
+        "CustomVariablesSubcategoryHelp1": "Šioje ataskaitoje pateikiama informacija apie jūsų pasirinktinius kintamuosius. Spustelėkite kintamojo pavadinimą, kad pamatytumėte reikšmių pasiskirstymą.",
+        "CustomVariablesSubcategoryHelp2": "Daugiau šia tema skaitykite internetiniame vadove.",
+        "Index": "Indeksas",
+        "ManageDescription": "Šioje apžvalgoje rodomos visos pasirinktinių kintamųjų vietos ir jų naudojimas svetainėje „%s“. Kiekvienoje vietoje pavadinimai surikiuoti pagal bendrą naudojimo dažnį.",
+        "MetricsAreOnlyAvailableForVisitScope": "Pastaba: rodikliai „%1$s“ pasiekiami tik pasirinktiniams kintamiesiems, kurių aprėptis yra „%2$s“.",
+        "MetricsNotAvailableForPageScope": "Pasirinktiniams kintamiesiems, kurių aprėptis yra „%1$s“, šių rodiklių stulpelio reikšmė yra %2$s",
+        "PluginDescription": "Pasirinktiniai kintamieji yra pavadinimo ir reikšmės poros, kurias naudodami JavaScript API galite priskirti lankytojams ar bet kuriam jų veiksmui. Tada Matomo pateiks apsilankymų, puslapių ir konversijų skaičių pagal kiekvieną iš šių pasirinktinių pavadinimų ir reikšmių. Išsamius kiekvieno naudotojo ir veiksmo pasirinktinius kintamuosius galite peržiūrėti lankytojų žurnale. Šis įskiepis būtinas norint naudoti el. prekybos analizės funkciją!",
+        "ScopeConversion": "konversijos aprėptis",
+        "ScopePage": "puslapio aprėptis",
+        "ScopeVisit": "apsilankymo aprėptis",
+        "ScopeX": "Aprėptis: %s",
+        "SlotsReportIsGeneratedOverTime": "Šios ataskaitos duomenys kaupiami laikui bėgant. Pirmieji duomenys gali pasirodyti po dienos ar dviejų, o visiškai tiksli ataskaita – po kelių savaičių.",
+        "ToCreateCustomVarExecute": "Norėdami sukurti naują pasirinktinio kintamojo vietą, Matomo diegimo aplanke įvykdykite šią komandą:",
+        "Unused": "Nenaudojama",
+        "UsageDetails": "Nuo svetainės sukūrimo: apsilankymų – %1$s, veiksmų – %2$s.",
         "Usages": "Naudojimai"
     }
 }
