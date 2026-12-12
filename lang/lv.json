@@ -1,5 +1,27 @@
 {
     "CustomVariables": {
-        "CustomVariablesSubcategoryHelp2": "Vairāk par šo tēmu uzziniet tiešsaistes rokasgrāmatā."
+        "ColumnCustomVariableName": "Pielāgotā mainīgā nosaukums",
+        "ColumnCustomVariableValue": "Pielāgotā mainīgā vērtība",
+        "CreateNewSlot": "Palielināt pieejamo pielāgoto mainīgo vietu skaitu",
+        "CreatingCustomVariableTakesTime": "Jaunas pielāgotā mainīgā vietas izveide atkarībā no datubāzes lieluma var aizņemt ilgu laiku. Tāpēc to var izdarīt tikai ar komandrindā izpildāmu komandu.",
+        "CurrentAvailableCustomVariables": "Pašlaik katrai vietnei varat izmantot līdz %s pielāgotajiem mainīgajiem.",
+        "CustomVariables": "Pielāgotie mainīgie",
+        "CustomVariablesReportDocumentation": "Šajā pārskatā ir informācija par jūsu pielāgotajiem mainīgajiem. Noklikšķiniet uz mainīgā nosaukuma, lai skatītu vērtību sadalījumu. %1$s Plašāku vispārīgu informāciju par pielāgotajiem mainīgajiem skatiet %2$spielāgoto mainīgo dokumentācijā vietnē matomo.org%3$s",
+        "CustomVariablesSubcategoryHelp1": "Šajā pārskatā ir informācija par jūsu pielāgotajiem mainīgajiem. Noklikšķiniet uz mainīgā nosaukuma, lai skatītu vērtību sadalījumu.",
+        "CustomVariablesSubcategoryHelp2": "Vairāk par šo tēmu uzziniet tiešsaistes rokasgrāmatā.",
+        "Index": "Indekss",
+        "ManageDescription": "Šajā pārskatā redzamas visas pielāgoto mainīgo vietas un to izmantojums vietnei “%s”. Nosaukumi katrā vietā ir sakārtoti pēc kopējā izmantošanas biežuma.",
+        "MetricsAreOnlyAvailableForVisitScope": "Piezīme: rādītāji %1$s ir pieejami tikai pielāgotajiem mainīgajiem ar tvērumu %2$s.",
+        "MetricsNotAvailableForPageScope": "Pielāgotajiem mainīgajiem ar tvērumu %1$s šo rādītāju kolonnas vērtība ir %2$s",
+        "PluginDescription": "Pielāgotie mainīgie ir pāri (nosaukums, vērtība), kurus ar JavaScript API varat piešķirt apmeklētājiem vai jebkurai viņu darbībai. Pēc tam Matomo pārskatos rādīs apmeklējumu, lapu un reklāmguvumu skaitu katram pielāgotajam nosaukumam un vērtībai. Detalizētus pielāgotos mainīgos par katru lietotāju un darbību skatiet apmeklētāju žurnālā. Šis spraudnis ir vajadzīgs e-komercijas analītikas iespējai!",
+        "ScopeConversion": "reklāmguvuma tvērums",
+        "ScopePage": "lapas tvērums",
+        "ScopeVisit": "apmeklējuma tvērums",
+        "ScopeX": "Tvērums: %s",
+        "SlotsReportIsGeneratedOverTime": "Šī pārskata dati tiks aizpildīti laika gaitā. Var paiet viena vai divas dienas, līdz parādīsies dati, un dažas nedēļas, līdz pārskats būs pilnīgi precīzs.",
+        "ToCreateCustomVarExecute": "Lai izveidotu jaunu pielāgotā mainīgā vietu, savā Matomo instalācijā izpildiet šo komandu:",
+        "Unused": "Neizmantots",
+        "UsageDetails": "%1$s apmeklējumi un %2$s darbības kopš šīs vietnes izveides.",
+        "Usages": "Izmantošanas reizes"
     }
 }
