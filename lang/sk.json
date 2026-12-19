@@ -2,9 +2,26 @@
     "CustomVariables": {
         "ColumnCustomVariableName": "Názov vlastnej premennej",
         "ColumnCustomVariableValue": "Hodnota vlastnej premennej",
+        "CreateNewSlot": "Zvýšiť počet dostupných pozícií vlastných premenných",
+        "CreatingCustomVariableTakesTime": "Vytvorenie novej pozície vlastnej premennej môže v závislosti od veľkosti databázy trvať dlho. Preto sa dá vykonať iba príkazom spusteným v príkazovom riadku.",
+        "CurrentAvailableCustomVariables": "Momentálne môžete na každom webe používať najviac %s vlastných premenných.",
         "CustomVariables": "Vlastné premenné",
-        "ScopeX": "Rozsah %s",
+        "CustomVariablesReportDocumentation": "Tento report obsahuje informácie o vašich vlastných premenných. Kliknutím na názov premennej zobrazíte rozdelenie jej hodnôt. %1$s Ďalšie všeobecné informácie o vlastných premenných nájdete v %2$sdokumentácii vlastných premenných na matomo.org%3$s",
+        "CustomVariablesSubcategoryHelp1": "Tento report obsahuje informácie o vašich vlastných premenných. Kliknutím na názov premennej zobrazíte rozdelenie jej hodnôt.",
+        "CustomVariablesSubcategoryHelp2": "Viac informácií o tejto téme nájdete v online príručke.",
         "Index": "Index",
-        "Unused": "Nepoužité"
+        "ManageDescription": "Tento prehľad zobrazuje všetky pozície vlastných premenných a ich využitie pre web '%s'. Názvy v každej pozícii sú zoradené podľa celkovej frekvencie použitia.",
+        "MetricsAreOnlyAvailableForVisitScope": "Poznámka: Metriky %1$s sú dostupné iba pre vlastné premenné s rozsahom %2$s.",
+        "MetricsNotAvailableForPageScope": "Pri vlastných premenných s rozsahom %1$s je hodnota stĺpca pre tieto metriky %2$s",
+        "PluginDescription": "Vlastné premenné sú dvojice (názov, hodnota), ktoré môžete pomocou rozhrania JavaScript API priradiť návštevníkom alebo ktorejkoľvek ich akcii. Matomo potom pre každý z týchto vlastných názvov a hodnôt uvádza počet návštev, stránok a konverzií. Podrobné vlastné premenné pre každého používateľa a akciu nájdete v Denníku návštev. Tento plugin je potrebný na používanie analytiky elektronického obchodu!",
+        "ScopeConversion": "rozsah: konverzia",
+        "ScopePage": "rozsah: stránka",
+        "ScopeVisit": "rozsah: návšteva",
+        "ScopeX": "Rozsah %s",
+        "SlotsReportIsGeneratedOverTime": "Údaje pre tento report sa budú postupne zhromažďovať. Prvé údaje sa môžu zobraziť až po jednom či dvoch dňoch a report bude plne presný až po niekoľkých týždňoch.",
+        "ToCreateCustomVarExecute": "Ak chcete vytvoriť novú pozíciu vlastnej premennej, spustite vo svojej inštalácii Matomo nasledujúci príkaz:",
+        "Unused": "Nepoužité",
+        "UsageDetails": "Od vytvorenia tohto webu: počet návštev %1$s a počet akcií %2$s.",
+        "Usages": "Použitia"
     }
 }
