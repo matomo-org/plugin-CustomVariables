@@ -2,16 +2,26 @@
     "CustomVariables": {
         "ColumnCustomVariableName": "Kustomoidun muuttujan nimi",
         "ColumnCustomVariableValue": "Kustomoidun muuttujan arvo",
+        "CreateNewSlot": "Kasvata käytettävissä olevien kustomoitujen muuttujien paikkojen määrää",
+        "CreatingCustomVariableTakesTime": "Uuden kustomoidun muuttujan paikan luominen voi kestää pitkään tietokannan koosta riippuen. Siksi se on mahdollista vain komennolla, joka on suoritettava komentoriviltä.",
+        "CurrentAvailableCustomVariables": "Voit tällä hetkellä käyttää enintään %s kustomoitua muuttujaa sivustoa kohden.",
         "CustomVariables": "Kustomoidut muuttujat",
         "CustomVariablesReportDocumentation": "Tämä raportti sisältää tietoa kustomoiduista muuttujastasi. Voit tarkastella eri arvojen määrää klikkaamalla muuttujan nimeä. %1$s Saat lisätietoa kustomoiduista muuttujista %2$sCustom Variables%3$s-sivulta matomo.orgista (englanninkielinen)",
+        "CustomVariablesSubcategoryHelp1": "Tämä raportti sisältää tietoa kustomoiduista muuttujistasi. Napsauta muuttujan nimeä nähdäksesi arvojen jakauman.",
+        "CustomVariablesSubcategoryHelp2": "Lue lisää tästä aiheesta verkko-oppaasta.",
+        "Index": "Indeksi",
+        "ManageDescription": "Tämä on yleiskatsaus kaikista kustomoiduista muuttujista ja niiden käytöstä verkkosivulla '%s'. Nimet on järjestetty käyttömäärien mukaan.",
+        "MetricsAreOnlyAvailableForVisitScope": "Huomaa: mittarit %1$s ovat käytettävissä vain kustomoiduille muuttujille, joiden alueena on %2$s.",
+        "MetricsNotAvailableForPageScope": "Kustomoiduille muuttujille, joiden alueena on %1$s, näiden mittareiden sarakearvo on %2$s",
+        "PluginDescription": "Kustomoidut muuttujat ovat (nimi, arvo) -pareja, jotka voit liittää JavaScript-rajapinnan avulla kävijöihin tai mihin tahansa heidän toimintoihinsa. Matomo raportoi sitten käyntien, sivujen ja konversioiden määrän kullekin nimelle ja arvolle. Näet kunkin käyttäjän ja toiminnon kustomoidut muuttujat yksityiskohtaisesti käyntilokissa. Tämä lisäosa tarvitaan verkkokauppa-analytiikkaominaisuuden käyttämiseen!",
+        "ScopeConversion": "alueena konversio",
         "ScopePage": "alueena sivu",
         "ScopeVisit": "alueena käynti",
-        "ManageDescription": "Tämä on yleiskatsaus kaikista kustomoiduista muuttujista ja niiden käytöstä verkkosivulla '%s'. Nimet on järjestetty käyttömäärien mukaan.",
         "ScopeX": "Alueena %s",
-        "Index": "Indeksi",
-        "Usages": "Käytöt",
+        "SlotsReportIsGeneratedOverTime": "Tämän raportin tiedot kertyvät ajan mittaan. Tietojen näkyminen voi kestää päivän tai kaksi, ja raportti on täysin tarkka vasta muutaman viikon kuluttua.",
+        "ToCreateCustomVarExecute": "Luo uusi kustomoidun muuttujan paikka suorittamalla seuraava komento Matomo-asennuksessasi:",
         "Unused": "Käyttämätön",
         "UsageDetails": "%1$s käyntiä ja %2$s toimintoa tämän sivuston luomisen jälkeen.",
-        "CustomVariablesSubcategoryHelp2": "Lue lisää tästä aiheesta verkko-oppaasta."
+        "Usages": "Käytöt"
     }
 }
