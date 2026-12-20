@@ -1,5 +1,8 @@
 # CHANGELOG
 
+6.0.5
+- Updated translations
+
 6.0.4 - 2026-12-14
 - Updated translations
 
