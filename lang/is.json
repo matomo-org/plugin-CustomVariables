@@ -1,1 +1,27 @@
-{}
+{
+    "CustomVariables": {
+        "ColumnCustomVariableName": "Heiti sérsniðinnar breytu",
+        "ColumnCustomVariableValue": "Gildi sérsniðinnar breytu",
+        "CreateNewSlot": "Fjölga tiltækum plássum fyrir sérsniðnar breytur",
+        "CreatingCustomVariableTakesTime": "Það getur tekið langan tíma að búa til nýtt pláss fyrir sérsniðna breytu, eftir stærð gagnagrunnsins. Þess vegna er það aðeins hægt með skipun sem þarf að keyra á skipanalínunni.",
+        "CurrentAvailableCustomVariables": "Eins og er geturðu notað allt að %s sérsniðnar breytur á hvern vef.",
+        "CustomVariables": "Sérsniðnar breytur",
+        "CustomVariablesReportDocumentation": "Þessi skýrsla inniheldur upplýsingar um sérsniðnu breyturnar þínar. Smelltu á heiti breytu til að sjá dreifingu gildanna. %1$s Frekari upplýsingar um sérsniðnar breytur almennt eru í %2$sleiðbeiningum um sérsniðnar breytur á matomo.org%3$s",
+        "CustomVariablesSubcategoryHelp1": "Þessi skýrsla inniheldur upplýsingar um sérsniðnu breyturnar þínar. Smelltu á heiti breytu til að sjá dreifingu gildanna.",
+        "CustomVariablesSubcategoryHelp2": "Lestu meira um þetta efni í leiðbeiningunum á netinu.",
+        "Index": "Vísir",
+        "ManageDescription": "Þetta yfirlit sýnir öll pláss fyrir sérsniðnar breytur og notkun þeirra fyrir vefinn '%s'. Heitunum í hverju plássi er raðað eftir því hversu oft þau voru notuð alls.",
+        "MetricsAreOnlyAvailableForVisitScope": "Athugaðu: %1$s mælikvarðar eru aðeins tiltækir fyrir sérsniðnar breytur með gildissviðið %2$s.",
+        "MetricsNotAvailableForPageScope": "Fyrir sérsniðnar breytur með gildissviðið %1$s er gildi dálksins fyrir þessa mælikvarða %2$s",
+        "PluginDescription": "Sérsniðnar breytur eru pör (heiti, gildi) sem þú getur úthlutað gestum eða aðgerðum þeirra með JavaScript API. Matomo birtir síðan skýrslur um fjölda heimsókna, síðna og umbreytinga fyrir hvert þessara heita og gilda. Skoðaðu ítarlegar sérsniðnar breytur fyrir hvern notanda og hverja aðgerð í heimsóknaskránni. Þessi íbót er nauðsynleg til að nota greiningu netverslunar!",
+        "ScopeConversion": "gildissvið: umbreyting",
+        "ScopePage": "gildissvið: síða",
+        "ScopeVisit": "gildissvið: heimsókn",
+        "ScopeX": "Gildissvið: %s",
+        "SlotsReportIsGeneratedOverTime": "Gögn fyrir þessa skýrslu safnast upp með tímanum. Það getur tekið dag eða tvo að sjá einhver gögn og nokkrar vikur þar til skýrslan er fullkomlega nákvæm.",
+        "ToCreateCustomVarExecute": "Til að búa til nýtt pláss fyrir sérsniðna breytu skaltu keyra eftirfarandi skipun í Matomo uppsetningunni þinni:",
+        "Unused": "Ónotað",
+        "UsageDetails": "%1$s heimsóknir og %2$s aðgerðir frá því að þessi vefur var stofnaður.",
+        "Usages": "Notkun"
+    }
+}
