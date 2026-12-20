@@ -1,5 +1,27 @@
 {
     "CustomVariables": {
-        "CustomVariables": "Dodatni parametri"
+        "ColumnCustomVariableName": "Ime dodatnega parametra",
+        "ColumnCustomVariableValue": "Vrednost dodatnega parametra",
+        "CreateNewSlot": "Povečajte število razpoložljivih mest za dodatne parametre",
+        "CreatingCustomVariableTakesTime": "Ustvarjanje novega mesta za dodatni parameter lahko traja dolgo, odvisno od velikosti podatkovne zbirke. Zato je to mogoče samo z ukazom, ki ga je treba izvesti v ukazni vrstici.",
+        "CurrentAvailableCustomVariables": "Trenutno največje število dodatnih parametrov na spletno mesto: %s.",
+        "CustomVariables": "Dodatni parametri",
+        "CustomVariablesReportDocumentation": "To poročilo vsebuje podatke o dodatnih parametrih. Kliknite ime parametra, da si ogledate porazdelitev vrednosti. %1$s Več splošnih informacij o dodatnih parametrih najdete v %2$sdokumentaciji dodatnih parametrov na matomo.org%3$s",
+        "CustomVariablesSubcategoryHelp1": "To poročilo vsebuje podatke o dodatnih parametrih. Kliknite ime parametra, da si ogledate porazdelitev vrednosti.",
+        "CustomVariablesSubcategoryHelp2": "Več o tej temi preberite v spletnem priročniku.",
+        "Index": "Indeks",
+        "ManageDescription": "Ta pregled prikazuje vsa mesta za dodatne parametre in njihovo uporabo za spletno mesto »%s«. Imena znotraj vsakega mesta so razvrščena po skupni pogostosti uporabe.",
+        "MetricsAreOnlyAvailableForVisitScope": "Opomba: metrike %1$s so na voljo samo za dodatne parametre z obsegom %2$s.",
+        "MetricsNotAvailableForPageScope": "Pri dodatnih parametrih z obsegom %1$s je vrednost v stolpcu za te metrike %2$s",
+        "PluginDescription": "Dodatni parametri so pari (ime, vrednost), ki jih lahko prek API-ja JavaScript dodelite obiskovalcem ali kateremu koli njihovemu dejanju. Matomo nato za vsako ime in vrednost po meri poroča o številu obiskov, strani in konverzij. Podrobne dodatne parametre za vsakega uporabnika in dejanje si lahko ogledate v dnevniku obiskov. Ta vtičnik je potreben za uporabo funkcije analitike e-trgovine!",
+        "ScopeConversion": "obseg konverzije",
+        "ScopePage": "obseg strani",
+        "ScopeVisit": "obseg obiska",
+        "ScopeX": "Obseg %s",
+        "SlotsReportIsGeneratedOverTime": "Podatki za to poročilo se zbirajo sčasoma. Prvi podatki se lahko pojavijo šele po dnevu ali dveh, poročilo pa bo povsem natančno po nekaj tednih.",
+        "ToCreateCustomVarExecute": "Če želite ustvariti novo mesto za dodatni parameter, v namestitvi Matomo izvedite naslednji ukaz:",
+        "Unused": "Neuporabljeno",
+        "UsageDetails": "Od ustvarjanja tega spletnega mesta: obiski: %1$s; dejanja: %2$s.",
+        "Usages": "Uporabe"
     }
 }
