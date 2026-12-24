@@ -1,1 +1,27 @@
-{}
+{
+    "CustomVariables": {
+        "ColumnCustomVariableName": "Nome da variable personalizada",
+        "ColumnCustomVariableValue": "Valor da variable personalizada",
+        "CreateNewSlot": "Aumentar o número de rañuras de variables personalizadas dispoñibles",
+        "CreatingCustomVariableTakesTime": "Crear unha rañura de variable personalizada nova pode levar moito tempo, segundo o tamaño da súa base de datos. Por iso só se pode facer cun comando que se debe executar na liña de comandos.",
+        "CurrentAvailableCustomVariables": "Actualmente pode usar ata %s variables personalizadas por sitio.",
+        "CustomVariables": "Variables personalizadas",
+        "CustomVariablesReportDocumentation": "Este informe contén información sobre as súas variables personalizadas. Prema no nome dunha variable para ver a distribución dos valores. %1$s Para obter máis información sobre as variables personalizadas en xeral, lea a %2$sdocumentación das variables personalizadas en matomo.org%3$s",
+        "CustomVariablesSubcategoryHelp1": "Este informe contén información sobre as súas variables personalizadas. Prema no nome dunha variable para ver a distribución dos valores.",
+        "CustomVariablesSubcategoryHelp2": "Obteña máis información sobre este tema na guía en liña.",
+        "Index": "Índice",
+        "ManageDescription": "Esta visión xeral mostra todas as rañuras de variables personalizadas e o seu uso no sitio web '%s'. Os nomes de cada rañura están ordenados pola frecuencia total de uso.",
+        "MetricsAreOnlyAvailableForVisitScope": "Nota: as métricas %1$s só están dispoñibles para as variables personalizadas do ámbito %2$s.",
+        "MetricsNotAvailableForPageScope": "Para as variables personalizadas do ámbito %1$s, o valor da columna destas métricas é %2$s",
+        "PluginDescription": "As variables personalizadas son pares (nome, valor) que pode asignar mediante a API de JavaScript aos visitantes ou a calquera das súas accións. Matomo informará de cantas visitas, páxinas e conversións hai para cada un destes nomes e valores personalizados. Vexa as variables personalizadas detalladas de cada usuario e acción no Rexistro de visitas. Este complemento é necesario para usar a función de analítica de comercio electrónico!",
+        "ScopeConversion": "ámbito conversión",
+        "ScopePage": "ámbito páxina",
+        "ScopeVisit": "ámbito visita",
+        "ScopeX": "Ámbito %s",
+        "SlotsReportIsGeneratedOverTime": "Os datos deste informe iranse completando co tempo. Poden pasar un ou dous días ata que vexa datos e unhas semanas ata que o informe sexa totalmente preciso.",
+        "ToCreateCustomVarExecute": "Para crear unha rañura de variable personalizada nova, execute o seguinte comando na súa instalación de Matomo:",
+        "Unused": "Sen usar",
+        "UsageDetails": "%1$s visitas e %2$s accións desde a creación deste sitio web.",
+        "Usages": "Usos"
+    }
+}
